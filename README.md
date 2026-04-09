@@ -1,1 +1,1 @@
-# MultiModalRAG
+# MultiModalRetriever
